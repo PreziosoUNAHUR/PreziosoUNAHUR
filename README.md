@@ -1,35 +1,44 @@
-# 👋 Franco Prezioso | Técnico en Programación | Backend Developer
+# 👋 Franco Prezioso | Backend & Full Stack Developer
 
-Soy **Técnico en Programación** egresado de la Universidad Nacional de Hurlingham (UNAHUR). Me considero un desarrollador con mentalidad de *builder*: me apasiona construir soluciones desde cero, experimentar con arquitecturas y entender cómo funcionan las cosas por detrás. 
+**Técnico en Programación** graduado de la Universidad Nacional de Hurlingham (UNAHUR) y estudiante de la **Licenciatura en Ciberseguridad**. Actualmente me desempeño como **Estudiante Asistente (Tutor)** en la materia *Organización de Computadoras* en UNAHUR.
 
-Tengo experiencia sólida desarrollando backends y APIs, y me motiva integrar nuevas tecnologías e IA para resolver problemas reales. Busco mi primer desafío profesional en un entorno dinámico y de alto aprendizaje.
+Me considero un desarrollador con mentalidad de *builder*: me apasiona diseñar arquitecturas desde cero, optimizar bases de datos y construir software robusto que resuelva problemas reales. Tengo experiencia desarrollando APIs REST, aplicaciones en tiempo real, sistemas de gestión comercial e integrando herramientas de IA en flujos de trabajo.
+
+📍 **Ituzaingó, Buenos Aires, Argentina** | 🌎 **Disponible para trabajo remoto (LATAM / Uruguay) o relocalización**
 
 ---
 
 ### 🚀 Proyectos Destacados
 
-| **Gestor de Laboratorios** | Sistema integral de gestión de inventario y laboratorios. <br> *Stack:* **Node.js, JavaScript, PostgreSQL, Sequelize, React** | [Ver Repositorio](https://github.com/DesApp-2026c1-Grupo10) |
-
-| **Modding & Scripts RPG** | Desarrollo independiente de mods y sistemas de estadísticas RPG, aplicando POO y lógica interna de videojuegos. <br> *Stack:* **C#** | [Ver Repositorio](https://github.com/PreziosoUNAHUR/TerrariaMod-RPGAgento) |
-
----
-
-### ⚙️ Habilidades Core (Tech Stack)
-
-- **Backend & Bases de Datos:** Node.js, JavaScript, TypeScript, PostgreSQL, Sequelize, SQL, Java, Spring Boot, Hibernate.
-- **Frontend:** HTML, CSS, React.
-- **Herramientas & Entornos:** Git/GitHub, Postman, Maven/Gradle.
+| Proyecto | Descripción & Arquitectura | Stack Principal | Código |
+| :--- | :--- | :--- | :--- |
+| **🛒 Gestor Kioscos** | Aplicación POS (Punto de Venta) *offline-first* multiplataforma para gestión de inventario, escaneo de códigos de barras, cierre de caja multi-medio, cuenta corriente (fiado) y reportes. | **TypeScript, React Native, Expo, SQLite, Supabase** | [Ver Repo](https://github.com/PreziosoUNAHUR/gestion-kioscos) |
+| **💬 ChatRealTime** | Plataforma de mensajería en tiempo real con salas administrables, notificaciones de mensajes no leídos, validación de esquemas y autenticación segura. | **Node.js, Express, TypeScript, Socket.IO, Prisma, PostgreSQL, React** | [Ver Perfil](https://github.com/PreziosoUNAHUR) |
+| **🧪 AppLab (GestiónLab)** | Sistema integral para reserva de laboratorios universitarios y control de inventario con actualizaciones en vivo y métricas. | **Node.js, Express, PostgreSQL, Sequelize, WebSockets, React, TypeScript** | [Ver Repo](https://github.com/DesApp-2026c1-Grupo10) |
+| **⚔️ RPGARGENTO (Terraria Mod)** | Desarrollo de mecánicas customizadas, sistemas de estadísticas RPG e interfaces gráficas aplicando Programación Orientada a Objetos sobre tModLoader. | **C#, .NET, POO** | [Ver Repo](https://github.com/PreziosoUNAHUR/TerrariaMod-RPGAgento) |
 
 ---
 
-### 💡 Habilidades Humanas (Soft Skills)
+### ⚙️ Stack Tecnológico
 
-Mi formación universitaria se complementa con el programa **Oracle Next Education (ONE)**, donde desarrollé competencias clave para el trabajo en equipos ágiles:
-
-- **Proactividad y Autogestión:** Metodologías para organizar tiempos y tareas de forma autónoma (esencial para trabajo remoto).
-- **Pensamiento Crítico y Adaptabilidad:** Facilidad para iterar código, debuggear problemas complejos y adaptarme a nuevas tecnologías.
-- **Agilidad de Negocio:** Entendimiento de los principios ágiles para aportar valor rápido según las prioridades del proyecto.
-- **Comunicación Efectiva:** Capacidad para documentar código, articular problemas técnicos de manera clara y colaborar en equipo.
+- **Backend & APIs:** Node.js, Express, TypeScript, JavaScript, Java, Spring Boot, C#, Socket.IO, Zod, JWT.
+- **Bases de Datos & ORMs:** PostgreSQL, MySQL, SQLite, MongoDB, Supabase, Prisma, Sequelize, Hibernate.
+- **Frontend & Mobile:** React, React Native (Expo), HTML5, CSS3, Zustand, Material UI.
+- **DevOps, Seguridad & Herramientas:** Git/GitHub, Docker, Linux / Bash (WSL), Postman, Maven/Gradle.
 
 ---
-📫 **Contacto:** [[Mi LinkedIn](https://www.linkedin.com/in/franco-prezioso-a91001258/)] | [Mi Email franco.prezioso@estudiantes.unahur.edu.ar]
+
+### 💡 Perfil Profesional & Trabajo en Equipo
+
+Complemento mi formación universitaria y mi rol docente con la certificación en desarrollo ágil de **Oracle Next Education (ONE)**:
+
+- **Autonomía y mentalidad remota:** Experiencia gestionando proyectos de punta a punta, documentando arquitectura y trabajando de forma asíncrona.
+- **Resolución de problemas y base técnica:** Sólidos fundamentos en arquitectura de computadoras, redes, seguridad informática y debugging.
+- **Comunicación técnica:** Capacidad para explicar conceptos complejos con claridad (entrenada dictando tutorías universitarias y talleres comunitarios) y colaborar en equipos ágiles.
+
+---
+
+### 📫 Contacto
+
+- **LinkedIn:** [linkedin.com/in/franco-prezioso-a91001258](https://www.linkedin.com/in/franco-prezioso-a91001258/)
+- **Email:** [franco.prezioso@estudiantes.unahur.edu.ar](mailto:franco.prezioso@estudiantes.unahur.edu.ar)
