@@ -12,8 +12,8 @@ Me considero un desarrollador con mentalidad de *builder*: me apasiona diseñar 
 
 | Proyecto | Descripción & Arquitectura | Stack Principal | Código |
 | :--- | :--- | :--- | :--- |
-| **🛒 Gestor Kioscos** | Aplicación POS (Punto de Venta) *offline-first* multiplataforma para gestión de inventario, escaneo de códigos de barras, cierre de caja multi-medio, cuenta corriente (fiado) y reportes. | **TypeScript, React Native, Expo, SQLite, Supabase** | [Ver Repo](https://github.com/PreziosoUNAHUR/gestion-kioscos) |
-| **💬 ChatRealTime** | Plataforma de mensajería en tiempo real con salas administrables, notificaciones de mensajes no leídos, validación de esquemas y autenticación segura. | **Node.js, Express, TypeScript, Socket.IO, Prisma, PostgreSQL, React** | [Ver Perfil](https://github.com/PreziosoUNAHUR) |
+| **🛒 Gestor Kioscos** | Aplicación POS (Punto de Venta) *offline-first* multiplataforma para gestión de inventario, escaneo de códigos de barras, cierre de caja multi-medio, cuenta corriente (fiado) y reportes. | **TypeScript, React Native, Expo, SQLite, Supabase** | [Ver Repo]([https://github.com/PreziosoUNAHUR/gestion-kioscos](https://github.com/PreziosoUNAHUR/Gestor-Kioscos)) |
+| **💬 ChatRealTime** | Plataforma de mensajería en tiempo real con salas administrables, notificaciones de mensajes no leídos, validación de esquemas y autenticación segura. | **Node.js, Express, TypeScript, Socket.IO, Prisma, PostgreSQL, React** | [Ver Repo]([https://github.com/PreziosoUNAHUR](https://github.com/PreziosoUNAHUR/ChatRealTime)) |
 | **🧪 AppLab (GestiónLab)** | Sistema integral para reserva de laboratorios universitarios y control de inventario con actualizaciones en vivo y métricas. | **Node.js, Express, PostgreSQL, Sequelize, WebSockets, React, TypeScript** | [Ver Repo](https://github.com/DesApp-2026c1-Grupo10) |
 | **⚔️ RPGARGENTO (Terraria Mod)** | Desarrollo de mecánicas customizadas, sistemas de estadísticas RPG e interfaces gráficas aplicando Programación Orientada a Objetos sobre tModLoader. | **C#, .NET, POO** | [Ver Repo](https://github.com/PreziosoUNAHUR/TerrariaMod-RPGAgento) |
 
